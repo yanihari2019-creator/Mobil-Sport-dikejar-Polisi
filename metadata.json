@@ -1,0 +1,6 @@
+{
+  "name": "Mobil Sport Dikejar Polisi",
+  "description": "Media pembelajaran interaktif perkalian bilangan bulat berbasis game balap kejar-kejaran mobil sport dan polisi di jalan tiga lajur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
